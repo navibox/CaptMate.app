@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Licence, payment or account / 许可证、付款、账号问题"
+    url: https://captmate.com
+    about: "Please contact us privately via captmate.com — not in public issues. / 请通过官网私下联系，不要发在公开的 Issues 里。"
