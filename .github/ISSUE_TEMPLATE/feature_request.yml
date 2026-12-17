@@ -1,0 +1,22 @@
+name: "Feature request / 功能建议"
+description: "An idea to make CaptMate better / 新功能或改进建议"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What do you need on the bridge? / 你在驾驶台上遇到什么需要？"
+      description: "The situation and the problem, e.g. berthing at night, pilot boarding ... / 使用场景和问题，例如夜间靠泊、引航员登轮……"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea / 你的建议"
+      description: "How CaptMate could help. Sketches or photos of other equipment welcome. / CaptMate 可以怎么做，欢迎附草图或其他设备的照片。"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "App version (optional) / 应用版本（可选）"

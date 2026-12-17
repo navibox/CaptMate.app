@@ -1,0 +1,61 @@
+name: "Bug report / 问题报告"
+description: "Something does not work as expected / 功能不正常、出错或崩溃"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Issues are public — **do not post** licence codes, e-mail addresses or account details.
+        感谢反馈。Issues 是公开的，**请不要贴出**激活码、邮箱或账号信息。
+  - type: input
+    id: version
+    attributes:
+      label: "App version / 应用版本"
+      description: "Gear › About / 齿轮 › 关于"
+      placeholder: "2.4.18"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: "Installed from / 安装来源"
+      options:
+        - "Google Play"
+        - "APK (captmate.com)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Phone / tablet model and Android version / 手机或平板型号、Android 版本"
+      placeholder: "Samsung Galaxy Tab S9, Android 14"
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: "Data source / 数据源"
+      description: "TCP / UDP / Bluetooth / phone GPS / replay, and the gateway or device / 类型以及网关或设备"
+      placeholder: "UDP 10110, Pilot Plug ..."
+  - type: textarea
+    id: steps
+    attributes:
+      label: "What happened? / 发生了什么？"
+      description: "Steps, what you expected, what happened / 操作步骤、预期结果、实际结果"
+      placeholder: |
+        1. ...
+        2. ...
+        Expected / 预期：...
+        Actual / 实际：...
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: "Screenshots, recording, log / 截图、录屏、数据记录"
+      description: "Drag files here. For data problems, a short recording helps: gear › Record data, then export the log. / 把文件拖到这里。数据相关问题请附一段记录：齿轮 › 录制数据，然后导出日志。"
+  - type: input
+    id: area
+    attributes:
+      label: "Position or chart area (chart problems) / 位置或海区（海图问题）"
+      description: "You may round it / 可以取整"
